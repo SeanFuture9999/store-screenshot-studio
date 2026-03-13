@@ -83,7 +83,6 @@ Here's an actual Google Play listing generated with Store Screenshot Studio for 
   <img src="docs/examples/03-breakthrough-1080x1920.png" width="160" />
   <img src="docs/examples/04-pet-1080x1920.png" width="160" />
   <img src="docs/examples/05-skill-1080x1920.png" width="160" />
-  <img src="docs/examples/06-monthly-1080x1920.png" width="160" />
 </p>
 
 > All 6 screenshots were generated and exported in under 5 minutes.
