@@ -1,0 +1,42 @@
+{
+  "name": "store-screenshot-studio",
+  "version": "1.0.0",
+  "description": "Generate production-ready App Store (iOS) and Google Play (Android) screenshots with device mockups and marketing copy",
+  "author": "SeanFuture9999",
+  "license": "MIT",
+  "keywords": [
+    "app-store",
+    "google-play",
+    "screenshots",
+    "mockup",
+    "ios",
+    "android",
+    "nextjs",
+    "aso",
+    "marketing"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/SeanFuture9999/store-screenshot-studio.git"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "generate-placeholders": "node scripts/generate-placeholders.mjs"
+  },
+  "dependencies": {
+    "html-to-image": "^1.11.13",
+    "next": "16.1.6",
+    "react": "19.2.3",
+    "react-dom": "19.2.3"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "tailwindcss": "^4",
+    "typescript": "^5"
+  }
+}
