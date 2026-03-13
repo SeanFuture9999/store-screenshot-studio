@@ -17,7 +17,7 @@
 ## Quick Start
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/store-screenshot-studio.git
+git clone https://github.com/SeanFuture9999/store-screenshot-studio.git
 cd store-screenshot-studio
 npm install
 npm run dev
@@ -73,9 +73,20 @@ export const TEXT     = "#FFFFFF";   // headline text color
 | Android  | Phone           | 1080   | 1920   |
 | Android  | HD              | 1440   | 2560   |
 
-## Screenshots
+## Real-World Example
 
-> _Demo screenshots coming soon. Run the project locally to see the live preview._
+Here's an actual Google Play listing generated with Store Screenshot Studio for [仙界撿了屍 (Pickup Fairy)](https://play.google.com/store/apps/details?id=com.futureskart.pickupfairy) — a mobile RPG game:
+
+<p align="center">
+  <img src="docs/examples/01-hero-1080x1920.png" width="160" />
+  <img src="docs/examples/02-story-1080x1920.png" width="160" />
+  <img src="docs/examples/03-breakthrough-1080x1920.png" width="160" />
+  <img src="docs/examples/04-pet-1080x1920.png" width="160" />
+  <img src="docs/examples/05-skill-1080x1920.png" width="160" />
+  <img src="docs/examples/06-monthly-1080x1920.png" width="160" />
+</p>
+
+> All 6 screenshots were generated and exported in under 5 minutes.
 
 ## How It Works
 
